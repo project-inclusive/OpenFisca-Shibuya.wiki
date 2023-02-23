@@ -42,3 +42,11 @@ variablesのpythonファイル内でエラーが発生せず、出力された�
 - メソッド名 formula の代わりに forluma\_{年} や formula\_{年\}\_{月}\_{日} を使うと、指定した時刻以降のperiodの場合にのみ呼び出されます。  
 つまり、periodの場合分けでif文を使わずに済むようになります。  
 （参考） https://github.com/openfisca/openfisca-core/blob/fad5f69a91435c767cb6bca73de6a7d1b666c082/openfisca_core/variables/variable.py#L246
+
+
+## API
+
+- (APIのURL)/spec から仕様のjsonをgetできる。
+  - `definitions.世帯.properties` : 世帯に関する変数
+  - `definitions.人物.properties` : 人物に関する変数
+  - `paths` : APIのエンドポイント
