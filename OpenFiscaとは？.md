@@ -1,7 +1,8 @@
 ## OpenFiscaの概要
 OpenFiscaは、社会制度などをソフトウェアコードとして記述できる(Rule as Code)、フランス発のOSSです。  
-https://openfisca.org/en  
-https://github.com/openfisca  
+[公式HP](https://openfisca.org/en)  
+[Githubリポジトリ](https://github.com/openfisca)  
+[OpenFiscaのドキュメント](https://openfisca.org/doc/)   
 ライセンスはAGPLです。  
 フランスには[Mes Aides](https://www.mesdroitssociaux.gouv.fr/accueil/)という、福祉制度が機械可読に実装され、自分のプロフィールを入力すると自分が受けられる福祉制度が確認できるWebサイトがあります。  
 その裏側がOpenFiscaです。
